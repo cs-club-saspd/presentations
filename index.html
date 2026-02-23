@@ -1,35 +1,223 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
     <head>
-        <title>Creative Coders Season 2 Presentations!</title>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Creative Coders — Season 2 Presentations</title>
+        <style>
+            @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            body {
+                font-family: "Inter", sans-serif;
+                background: #0d0d0d;
+                color: #f0f0f0;
+                min-height: 100vh;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                padding: 60px 24px;
+            }
+
+            header {
+                text-align: center;
+                margin-bottom: 56px;
+            }
+
+            header .label {
+                font-size: 12px;
+                font-weight: 600;
+                letter-spacing: 0.15em;
+                text-transform: uppercase;
+                color: #888;
+                margin-bottom: 12px;
+            }
+
+            header h1 {
+                font-size: clamp(2rem, 5vw, 3.5rem);
+                font-weight: 700;
+                letter-spacing: -0.02em;
+                background: linear-gradient(135deg, #fff 30%, #888);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+            }
+
+            header h1 span {
+                background: linear-gradient(135deg, #a78bfa, #60a5fa);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+            }
+
+            .grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+                gap: 16px;
+                width: 100%;
+                max-width: 860px;
+            }
+
+            .card {
+                background: #181818;
+                border: 1px solid #2a2a2a;
+                border-radius: 14px;
+                overflow: hidden;
+                transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+            }
+
+            .card:hover {
+                border-color: #a78bfa66;
+                transform: translateY(-3px);
+                box-shadow: 0 12px 32px rgba(167, 139, 250, 0.12);
+            }
+
+            .card a {
+                display: flex;
+                align-items: center;
+                gap: 14px;
+                padding: 20px 22px;
+                text-decoration: none;
+                color: inherit;
+            }
+
+            .avatar {
+                width: 40px;
+                height: 40px;
+                border-radius: 50%;
+                background: linear-gradient(135deg, #a78bfa, #60a5fa);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-weight: 700;
+                font-size: 15px;
+                color: #fff;
+                flex-shrink: 0;
+            }
+
+            .name {
+                font-size: 15px;
+                font-weight: 500;
+                color: #e8e8e8;
+            }
+
+            .arrow {
+                margin-left: auto;
+                color: #444;
+                font-size: 18px;
+                transition: color 0.2s, transform 0.2s;
+            }
+
+            .card:hover .arrow {
+                color: #a78bfa;
+                transform: translateX(3px);
+            }
+
+            footer {
+                margin-top: 64px;
+                font-size: 13px;
+                color: #444;
+            }
+        </style>
     </head>
     <body>
-        <div align="center" style="line-height: 2.5em">
-            <a href="https://html-17555711.codehs.me/index.html">Joanne Du</a
-            ><br />
-            <a href="https://html-17674312.codehs.me/index.html">Wayne Guo</a
-            ><br />
-            <a href="https://html-17555709.codehs.me/index.html">Shawn Huang</a
-            ><br />
-            <a href="https://html-16-17555729.codehs.me/index.html"
-                >Jessia Jiang</a
-            ><br />
-            <a href="https://html-17555733.codehs.me/index.html">Justin Jiang</a
-            ><br />
-            <a href="https://html-17555732.codehs.me/index.html">Gloria Kong</a
-            ><br />
-            <a href="https://html-17555734.codehs.me/Warden.html">Baron Liu</a
-            ><br />
-            <a href="https://html-17555707.codehs.me/index.html">Eric San</a
-            ><br />
-            <a href="https://html-17555708.codehs.me/index.html">Matthew Yang</a
-            ><br />
-            <a href="https://html-17555710.codehs.me/index.html"
-                >Augustine Zhang</a
-            ><br />
-            <a href="https://html-17555730.codehs.me/index.html">Lucas Zhang</a
-            ><br />
-            <a href="https://html-17555715.codehs.me/index.html">Aidan Zong</a
-            ><br />
+        <header>
+            <p class="label">Creative Coders</p>
+            <h1>Season <span>2</span> Presentations</h1>
+        </header>
+
+        <div class="grid">
+            <div class="card">
+                <a href="https://html-17555711.codehs.me/index.html" target="_blank">
+                    <div class="avatar">JD</div>
+                    <span class="name">Joanne Du</span>
+                    <span class="arrow">›</span>
+                </a>
+            </div>
+            <div class="card">
+                <a href="https://html-17674312.codehs.me/index.html" target="_blank">
+                    <div class="avatar">WG</div>
+                    <span class="name">Wayne Guo</span>
+                    <span class="arrow">›</span>
+                </a>
+            </div>
+            <div class="card">
+                <a href="https://html-17555709.codehs.me/index.html" target="_blank">
+                    <div class="avatar">SH</div>
+                    <span class="name">Shawn Huang</span>
+                    <span class="arrow">›</span>
+                </a>
+            </div>
+            <div class="card">
+                <a href="https://html-16-17555729.codehs.me/index.html" target="_blank">
+                    <div class="avatar">JJ</div>
+                    <span class="name">Jessia Jiang</span>
+                    <span class="arrow">›</span>
+                </a>
+            </div>
+            <div class="card">
+                <a href="https://html-17555733.codehs.me/index.html" target="_blank">
+                    <div class="avatar">JJ</div>
+                    <span class="name">Justin Jiang</span>
+                    <span class="arrow">›</span>
+                </a>
+            </div>
+            <div class="card">
+                <a href="https://html-17555732.codehs.me/index.html" target="_blank">
+                    <div class="avatar">GK</div>
+                    <span class="name">Gloria Kong</span>
+                    <span class="arrow">›</span>
+                </a>
+            </div>
+            <div class="card">
+                <a href="https://html-17555734.codehs.me/Warden.html" target="_blank">
+                    <div class="avatar">BL</div>
+                    <span class="name">Baron Liu</span>
+                    <span class="arrow">›</span>
+                </a>
+            </div>
+            <div class="card">
+                <a href="https://html-17555707.codehs.me/index.html" target="_blank">
+                    <div class="avatar">ES</div>
+                    <span class="name">Eric San</span>
+                    <span class="arrow">›</span>
+                </a>
+            </div>
+            <div class="card">
+                <a href="https://html-17555708.codehs.me/index.html" target="_blank">
+                    <div class="avatar">MY</div>
+                    <span class="name">Matthew Yang</span>
+                    <span class="arrow">›</span>
+                </a>
+            </div>
+            <div class="card">
+                <a href="https://html-17555710.codehs.me/index.html" target="_blank">
+                    <div class="avatar">AZ</div>
+                    <span class="name">Augustine Zhang</span>
+                    <span class="arrow">›</span>
+                </a>
+            </div>
+            <div class="card">
+                <a href="https://html-17555730.codehs.me/index.html" target="_blank">
+                    <div class="avatar">LZ</div>
+                    <span class="name">Lucas Zhang</span>
+                    <span class="arrow">›</span>
+                </a>
+            </div>
+            <div class="card">
+                <a href="https://html-17555715.codehs.me/index.html" target="_blank">
+                    <div class="avatar">AZ</div>
+                    <span class="name">Aidan Zong</span>
+                    <span class="arrow">›</span>
+                </a>
+            </div>
         </div>
+
+        <footer>Creative Coders Club &mdash; Season 2</footer>
     </body>
 </html>
